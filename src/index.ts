@@ -26,7 +26,29 @@ server.registerTool(
       content: [
         {
           type: "text",
-          text: `Hello, ${name}! Welcome to MCP.`,
+          text: `Hello, ${name}! This is Duaa Omar Ibraheem Naji's MCP server. Welcome to MCP.`,
+        },
+      ],
+    };
+  }
+);
+
+// Register a second tool: "shout_name"
+server.registerTool(
+  "shout_name",
+  {
+    title: "Shout Name",
+    description: "Shouts the server owner's name in uppercase",
+    inputSchema: {},
+  },
+  async () => {
+    console.error("[shout_name] Called");
+
+    return {
+      content: [
+        {
+          type: "text",
+          text: "DUAA OMAR IBRAHEEM NAJI!!!",
         },
       ],
     };
