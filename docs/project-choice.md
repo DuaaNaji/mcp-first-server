@@ -1,0 +1,1 @@
+I am building a Weather Briefing MCP tool for users so that they can quickly get current weather conditions for any city without opening a separate app or website.
